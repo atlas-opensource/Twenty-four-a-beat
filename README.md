@@ -7,7 +7,7 @@ Hip Hop, Art, C.reative
 
 .(Baratone.listen).
 
-.(TroubleHereListen).gifted
+.(TroubleHere).gifted
 
 .distDigital
 
