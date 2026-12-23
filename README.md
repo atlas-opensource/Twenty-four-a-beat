@@ -5,7 +5,7 @@ Hip Hop, Art, Creative
 
 (NODEALANDALLBETSAREOFF)
 
-.(Baratone.listen).
+.(Baratone.l(ove)isten).
 
 .(TroubleHere).gifted
 
