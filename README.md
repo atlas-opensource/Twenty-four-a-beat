@@ -1,4 +1,11 @@
 # Twenty-four-a-beat
-Hip Hop, Art, Creative
+Hip Hop, Art, C.reative
 
-distDigital.(Baratone.listen).
+
+
+
+.(Baratone.listen).
+
+.distDigital
+
+
