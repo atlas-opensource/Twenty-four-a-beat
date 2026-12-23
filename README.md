@@ -3,6 +3,7 @@ Hip Hop, Art, C.reative
 
 
 
+(NODEALANDALLBETSAREOFF)
 
 .(Baratone.listen).
 
